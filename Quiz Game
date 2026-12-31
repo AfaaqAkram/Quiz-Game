@@ -1,0 +1,28 @@
+questions = [
+    {"q": "What is the capital of India?",
+     "options": ["A. Mumbai", "B. New Delhi", "C. Kolkata", "D. Chennai"],
+     "answer": "B"},
+    {"q": "How many players are in a football team on the pitch?",
+     "options": ["A. 9", "B. 10", "C. 11", "D. 12"],
+     "answer": "C"},
+    {"q": "Which symbol starts a comment in Python?",
+     "options": ["A. //", "B. <!--", "C. #", "D. %"],
+     "answer": "C"},
+]
+
+score = 0
+
+for item in questions:
+    print("\n" + item["q"])
+    for option in item["options"]:
+        print(option)
+
+    choice = input("Your answer (A/B/C/D): ").strip().upper()
+
+    if choice == item["answer"]:
+        print("Correct!")
+        score += 1
+    else:
+        print("Wrong. The answer is", item["answer"])
+
+print(f"\nYou scored {score} out of {len(questions)}")
